@@ -1,0 +1,7 @@
+{
+  "indexes": [
+    {"collectionGroup":"bookings","queryScope":"COLLECTION","fields":[{"fieldPath":"slotId","order":"ASCENDING"},{"fieldPath":"date","order":"ASCENDING"},{"fieldPath":"status","order":"ASCENDING"}]},
+    {"collectionGroup":"bookings","queryScope":"COLLECTION","fields":[{"fieldPath":"userId","order":"ASCENDING"},{"fieldPath":"createdAt","order":"DESCENDING"}]}
+  ],
+  "fieldOverrides": []
+}
